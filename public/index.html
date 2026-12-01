@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STSMS - Student Task and Submission Management System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN VIEW -->
+  <main id="login-view" class="login-wrap">
+    <section class="card login-card">
+      <div class="brand brand-large">STSMS</div>
+      <h1>Welcome</h1>
+      <p class="muted">Sign in to see your tasks and submissions.</p>
+
+      <div class="tabs" id="auth-tabs">
+        <button type="button" class="tab active" data-mode="login">Log In</button>
+        <button type="button" class="tab" data-mode="signup">Student Sign Up</button>
+      </div>
+
+      <form id="login-form">
+        <fieldset class="choice-group">
+          <legend>I am a</legend>
+          <label class="choice"><input type="radio" name="role" value="student" checked><span>Student</span></label>
+          <label class="choice"><input type="radio" name="role" value="teacher"><span>Teacher</span></label>
+        </fieldset>
+        <label class="field">Username
+          <input id="login-username" required autocomplete="username">
+        </label>
+        <label class="field">Password
+          <input id="login-password" type="password" required autocomplete="current-password">
+        </label>
+        <p id="login-error" class="error" role="alert"></p>
+        <button class="btn primary full" type="submit">Log In</button>
+      </form>
+
+      <form id="signup-form" hidden>
+        <label class="field">Full name
+          <input id="signup-name" required autocomplete="name">
+        </label>
+        <label class="field">Username
+          <input id="signup-username" required autocomplete="username">
+        </label>
+        <label class="field">Password (at least 6 characters)
+          <input id="signup-password" type="password" minlength="6" required autocomplete="new-password">
+        </label>
+        <p id="signup-error" class="error" role="alert"></p>
+        <button class="btn primary full" type="submit">Create Student Account</button>
+      </form>
+
+      <div class="demo">
+        <strong>Demo accounts</strong><br>
+        Teacher: <code>teacher</code> / <code>teacher123</code><br>
+        Student: <code>student1</code> / <code>student123</code>
+      </div>
+    </section>
+  </main>
+
+  <!-- APP VIEW -->
+  <div id="app-view" hidden>
+    <header class="topbar">
+      <div class="brand">STSMS</div>
+      <nav id="nav" aria-label="Main"></nav>
+      <div class="user">
+        <span id="user-label"></span>
+        <button type="button" class="btn" id="logout-btn">Log Out</button>
+      </div>
+    </header>
+    <main id="content" class="content"></main>
+  </div>
+
+  <dialog id="dlg"><div id="dlg-body"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

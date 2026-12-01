@@ -1,0 +1,61 @@
+{
+  "users": [
+    {
+      "id": "u_teacher1",
+      "name": "Ms. Reyes",
+      "username": "teacher",
+      "passwordHash": "65e6a950e68a23552b3be7b742e4796a:2c5bee0ad76c81340148b76eb2cb32040642afc73aedfdf3fd059b505bc5531bd011c5d1ba4437363f23f64236fb3739d0585784154a979b0c39ca2bea254a44",
+      "role": "teacher",
+      "createdAt": "2026-12-01T06:27:12.597Z"
+    },
+    {
+      "id": "u_student1",
+      "name": "Juan Dela Cruz",
+      "username": "student1",
+      "passwordHash": "42f574a90fb3d95d2aa6506845f20387:aa022e3158b02f816cb52da514e84fa0988b4028787bee7add1a10ed69bafbbafdabd475583f74061b132af041672b5f9cc319a413fab46cfef083868d263874",
+      "role": "student",
+      "createdAt": "2026-12-01T06:27:12.597Z"
+    },
+    {
+      "id": "u_student2",
+      "name": "Maria Santos",
+      "username": "student2",
+      "passwordHash": "25277752fad73a0fdbbe3dfad23e106c:0fd602bfbf1c1e705cbdc8411e0af8a731841bbea622bca4a25951f3a1cd7941c2f6c3870a9609a4a7d053f63576f8c1880860a7982b21243096b31b068c238e",
+      "role": "student",
+      "createdAt": "2026-12-01T06:27:12.597Z"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a_seed2",
+      "title": "Group Presentation Slides",
+      "description": "Upload your slides in PDF or PPTX format.",
+      "dueDate": "2026-12-11T15:59:00.000Z",
+      "points": 100,
+      "createdAt": "2026-12-01T06:27:12.597Z"
+    },
+    {
+      "id": "a_90103e72e3665d5a",
+      "title": "rewr5w3q",
+      "description": "terw",
+      "dueDate": "2026-12-08T15:59:00.000Z",
+      "points": 100,
+      "createdAt": "2026-12-01T06:28:21.391Z"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "s_fbd5662c9b644546",
+      "activityId": "a_90103e72e3665d5a",
+      "studentId": "u_student1",
+      "fileName": "Screenshot (11).png",
+      "storedName": "b4a27657c0a07261bc3be4f8ea5a2088",
+      "fileSize": 174790,
+      "note": "hrehehhe",
+      "submittedAt": "2026-12-01T06:29:10.380Z",
+      "grade": 10,
+      "feedback": "panget",
+      "gradedAt": "2026-12-01T06:29:45.920Z"
+    }
+  ]
+}
