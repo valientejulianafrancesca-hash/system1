@@ -1,0 +1,77 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 800,
+      "title": "Student Dashboard",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Teacher.dc.html",
+      "x": 1360,
+      "y": 0,
+      "w": 1280,
+      "h": 800,
+      "title": "Teacher Submissions",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Login.dc.html",
+      "x": 2720,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "title": "Login",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "ManageTasks.dc.html",
+      "x": 0,
+      "y": 920,
+      "w": 1280,
+      "h": 800,
+      "title": "Manage Tasks",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "CreateTask.dc.html",
+      "x": 1360,
+      "y": 920,
+      "w": 1280,
+      "h": 800,
+      "title": "Create Task",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "SubmitWork.dc.html",
+      "x": 2720,
+      "y": 920,
+      "w": 1280,
+      "h": 800,
+      "title": "Submit Work",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "FeedbackView.dc.html",
+      "x": 4080,
+      "y": 920,
+      "w": 1280,
+      "h": 800,
+      "title": "Student Feedback",
+      "expand": "fill",
+      "is_interactive": true
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Student Dashboard</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script></head>
+<body><x-dc><helmet><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap"><style>body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0F172A}
+*{box-sizing:border-box}
+.side{width:232px;background:#1D4ED8;color:#fff;padding:28px 16px;display:flex;flex-direction:column;gap:8px;flex-shrink:0}
+.logo{font-size:22px;font-weight:700;padding:0 12px 24px}
+.nav{padding:12px;border-radius:10px;font-size:15px;color:#DBEAFE}
+.nav.on{background:#fff;color:#1D4ED8;font-weight:600}
+.main{flex:1;background:#F5F9FF;padding:36px 40px;display:flex;flex-direction:column;gap:24px;min-width:0}
+h1{margin:0;font-size:28px}.sub{margin:4px 0 0;color:#475569;font-size:15px}
+.card{background:#fff;border:1px solid #DBEAFE;border-radius:14px;padding:20px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px}
+.num{font-size:32px;font-weight:700;color:#1D4ED8}.lbl{font-size:14px;color:#475569}
+.row{display:grid;grid-template-columns:2fr 1.2fr 1fr 1fr 1fr;gap:12px;align-items:center;padding:14px 0;border-top:1px solid #DBEAFE;font-size:15px}
+.hd{border-top:0;font-size:13px;color:#475569;font-weight:600;padding-top:0}
+.chip{display:inline-block;padding:4px 12px;border-radius:99px;font-size:13px;font-weight:600;width:fit-content}
+.c1{background:#DBEAFE;color:#1E40AF}.c2{background:#fff;border:1px solid #1D4ED8;color:#1D4ED8}.c3{background:#1D4ED8;color:#fff}
+.btn{min-height:44px;padding:0 20px;border-radius:10px;border:0;background:#1D4ED8;color:#fff;font:600 15px Inter,sans-serif}
+.btn.o{background:#fff;color:#1D4ED8;border:1px solid #1D4ED8}
+.in{min-height:44px;width:100%;border:1px solid #93C5FD;border-radius:10px;padding:0 14px;font:15px Inter,sans-serif;background:#fff}
+label{font-size:14px;font-weight:600;display:block;margin-bottom:6px}
+a.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap}a.btn:hover{filter:brightness(.94)}a.nav{display:block;text-decoration:none}a.nav:hover{background:rgba(255,255,255,.14)}a.nav.on:hover{background:#fff}a.logo{text-decoration:none;color:#fff;display:block}</style></helmet>
+<div style="display:flex;min-height:800px;width:100%"><div class="side" data-locked="true"><a class="logo" href="Main.dc.html">ClassTrack</a><a class="nav on" href="Main.dc.html">Dashboard</a><a class="nav" href="Main.dc.html">My Tasks</a><a class="nav" href="FeedbackView.dc.html">Submissions</a><a class="nav" href="Main.dc.html">Profile</a><a class="nav" href="Login.dc.html" style="margin-top:auto">Student · Log out</a></div><div class="main"><div><h1>My Tasks</h1><p class="sub">Track your assigned activities and submit your work.</p></div><div class="stats"><div class="card"><div class="num">4</div><div class="lbl">Assigned</div></div><div class="card"><div class="num">2</div><div class="lbl">Pending</div></div><div class="card"><div class="num">1</div><div class="lbl">Submitted</div></div><div class="card"><div class="num">1</div><div class="lbl">Graded</div></div></div><div class="card"><div class="row hd"><div>TASK</div><div>SUBJECT</div><div>DUE</div><div>STATUS</div><div></div></div><div class="row"><div style="font-weight:600">Linked List Exercise</div><div>Data Structures</div><div>Dec 5</div><div><span class="chip c2">Pending</span></div><div><a class="btnNone" href="SubmitWork.dc.html">Submit</a></div></div><div class="row"><div style="font-weight:600">Sorting Algorithms Report</div><div>Algorithms</div><div>Dec 8</div><div><span class="chip c1">Submitted</span></div><div><a class="btn o" href="SubmitWork.dc.html">View</a></div></div><div class="row"><div style="font-weight:600">Journal Entries Set</div><div>Accounting</div><div>Dec 3</div><div><span class="chip c3">Graded</span></div><div><a class="btn o" href="FeedbackView.dc.html">Feedback</a></div></div><div class="row"><div style="font-weight:600">Language Paradigms Essay</div><div>Programming Languages</div><div>Dec 10</div><div><span class="chip c2">Pending</span></div><div><a class="btnNone" href="SubmitWork.dc.html">Submit</a></div></div></div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+class Component extends DCLogic { renderVals() { return {}; } }
+</script></body></html>
